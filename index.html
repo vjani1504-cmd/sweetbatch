@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SweetBatch | Life Is Sweeter</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf3;
+    color: #3b2118;
+}
+
+header {
+    background: #3b2118;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: #fff2df;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #e8c69e;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: #ead9c3;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.slogan {
+    font-style: italic;
+    font-size: 17px !important;
+}
+
+.btn {
+    display: inline-block;
+    background: #3b2118;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #654331;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 75px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+/* Our Fillings */
+
+.fillings {
+    background: #f3e8d9;
+}
+
+.fillings-intro {
+    margin-bottom: 20px;
+}
+
+.filling-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.filling-card {
+    background: #fffaf3;
+    padding: 30px 15px;
+    border-radius: 16px;
+    transition: 0.3s;
+    border: 1px solid #e8d5b7;
+}
+
+.filling-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px #3b211820;
+}
+
+.filling-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.filling-card h3 {
+    font-size: 19px;
+}
+
+.filling-note {
+    background: #ead9c3;
+    max-width: 650px;
+    margin: 25px auto 0;
+    padding: 18px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+/* Special Offer */
+
+.offer {
+    background: #3b2118;
+    color: white;
+}
+
+.offer h2 {
+    color: #f0d9bd;
+}
+
+.offer-card {
+    background: #fffaf3;
+    color: #3b2118;
+    max-width: 440px;
+    margin: 30px auto 0;
+    padding: 35px;
+    border-radius: 18px;
+}
+
+.price {
+    font-size: 42px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.free {
+    background: #ead9c3;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 18px 0;
+    font-weight: bold;
+}
+
+.chocolate-info {
+    max-width: 650px;
+    margin: auto;
+}
+
+footer {
+    background: #3b2118;
+    color: #fff2df;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 750px) {
+    .filling-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero {
+        padding: 75px 15px;
+    }
+}
+
+@media (max-width: 380px) {
+    .filling-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SweetBatch.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#chocolates">Our Chocolates</a>
+        <a href="#fillings">Our Fillings</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Life Is Sweeter with SweetBatch</h1>
+    <p class="slogan">Be sweetie, not a meanie.</p>
+    <p>A little sweetness goes a long way.</p>
+    <a href="#chocolates" class="btn">Discover SweetBatch</a>
+</div>
+
+<section id="chocolates">
+    <h2>Our Chocolates</h2>
+
+    <div class="chocolate-info">
+        <p>
+            Discover the sweetness of SweetBatch!
+            Our bonbons are made to bring a little happiness
+            to your day.
+        </p>
+
+        <p style="margin-top: 20px;">
+            Our bonbon flavours are coming soon.
+            Stay tuned!
+        </p>
+    </div>
+</section>
+
+<section class="fillings" id="fillings">
+    <h2>Our Fillings</h2>
+
+    <p class="fillings-intro">
+        A little sweetness in every bite!
+        Discover the fillings inside our bonbons.
+    </p>
+
+    <div class="filling-grid">
+
+        <div class="filling-card">
+            <div class="filling-icon">🍯</div>
+            <h3>Caramel</h3>
+        </div>
+
+        <div class="filling-card">
+            <div class="filling-icon">🍫</div>
+            <h3>Chocolate Syrup</h3>
+        </div>
+
+        <div class="filling-card">
+            <div class="filling-icon">☁️</div>
+            <h3>Marshmallow</h3>
+        </div>
+
+        <div class="filling-card">
+            <div class="filling-icon">✨</div>
+            <h3>Sprinkles</h3>
+        </div>
+
+    </div>
+
+    <div class="filling-note">
+        Our fillings are selected by SweetBatch.
+        Customers cannot choose or customize their fillings.
+    </div>
+</section>
+
+<section class="offer">
+    <h2>Sweet Deals, Sweeter Smiles!</h2>
+    <p>Get more sweetness with our special offer.</p>
+
+    <div class="offer-card">
+        <h3>SweetBatch Bonbon Box</h3>
+
+        <div class="price">$6.00 CAD</div>
+
+        <p>10 Bonbons in every box</p>
+
+        <div class="free">
+            + 2 FREE BONBONS!
+        </div>
+
+        <h3>12 Bonbons for just $6.00</h3>
+
+        <p style="margin-top: 20px;">Want just one?</p>
+
+        <h3>$0.50 CAD per bonbon</h3>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About SweetBatch</h2>
+
+    <p>
+        Welcome to SweetBatch, where every bite brings
+        a little sweetness.
+        We're here to make your day a little sweeter,
+        one bonbon at a time!
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Get in Touch</h2>
+
+    <p>Want to know more about SweetBatch?</p>
+    <p>Stay tuned for more updates!</p>
+</section>
+
+<footer>
+    <h2>SweetBatch.</h2>
+    <p>Be sweetie, not a meanie.</p>
+    <p>© 2026 SweetBatch. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
